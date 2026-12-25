@@ -1,4 +1,4 @@
-# iAdb-api
+https://github.com/FileContainer/iAdb-api.git# iAdb-api
 ## Summary
 iAdb-api is a simplified version of [Shizuku-API](https://github.com/RikkaApps/Shizuku-API), only supporting Android 11 and above.
 
